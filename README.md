@@ -1,4 +1,4 @@
-# SIGCOMM '27 LaTeX template
+# The latex of VeriLoad for SIGCOMM'27
 
 This repository contains a minimal LaTeX template for submissions to
 [ACM SIGCOMM 2027](https://conferences.sigcomm.org/sigcomm/2027/). It

@@ -16,52 +16,26 @@
 \title{A \LaTeX\ Template for SIGCOMM 2027}
 
 % Author Block
-\author{Paper \# XXX, \getpagerefnumber{body:end} pages}
+\author{Paper \# 1234, \getpagerefnumber{body:end} pages}
 
 \begin{document}
 
 %% BEGIN BODY
-\begin{abstract}
-  \lipsum[1]
-\end{abstract}
+
 
 \maketitle
 
-\section{Introduction}
-\lipsum[2-5]
-
-\section{System Design}
-\lipsum[6-7]
-
-\subsection{The First Layer}
-\lipsum[8-9]
-
-\subsection{The Second Layer}
-\lipsum[10-11]
-
-\begin{figure}[tp]
-\centering
-\includegraphics[width=.9\columnwidth]{figures/cat}
-\caption{\protect\lipsum[12][1]}
-\end{figure}
-
-\section{Evaluation}
-\lipsum[13-14]
-
-\section{Related Work}
-\lipsum[15]
-And we need some citation here\cite{floyd1993random, stoica2001chord}.
-
-\lipsum[16]
-
-\section{Conclusion}
-\lipsum[17-18]
-%%% END BODY
+\input{latex/introduction.tex}
+\input{latex/details.tex}
+\input{latex/evaluation.tex}
+\input{latex/related.tex}
+\input{latex/conclusion.tex}
 
 \label{body:end}
+
 \balance
 
-\bibliographystyle{ACM-Reference-Format}
-\bibliography{reference}
+\bibliographystyle{latex/ACM-Reference-Format}
+\bibliography{latex/reference}
 
 \end{document}
