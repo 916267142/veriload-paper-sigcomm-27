@@ -1,0 +1,67 @@
+% Use ACM Article class, with review options for anonymous conference submission 
+\documentclass[sigconf,anon,review]{acmart}
+
+% Package for generating dummy text
+\usepackage{lipsum}
+
+% Package for balancing columns on final page
+\usepackage{balance}
+
+% Copyright and Conference settings -- mostly supressed for submission
+\renewcommand\footnotetextcopyrightpermission[1]{}
+\settopmatter{printacmref=false, printccs=false, printfolios=true}
+\acmConference{ACM SIGCOMM 2027 Conference}{August 8--12, 2027}{Bangkok, Thailand}
+
+% Title Block
+\title{A \LaTeX\ Template for SIGCOMM 2027}
+
+% Author Block
+\author{Paper \# XXX, \getpagerefnumber{body:end} pages}
+
+\begin{document}
+
+%% BEGIN BODY
+\begin{abstract}
+  \lipsum[1]
+\end{abstract}
+
+\maketitle
+
+\section{Introduction}
+\lipsum[2-5]
+
+\section{System Design}
+\lipsum[6-7]
+
+\subsection{The First Layer}
+\lipsum[8-9]
+
+\subsection{The Second Layer}
+\lipsum[10-11]
+
+\begin{figure}[tp]
+\centering
+\includegraphics[width=.9\columnwidth]{figures/cat}
+\caption{\protect\lipsum[12][1]}
+\end{figure}
+
+\section{Evaluation}
+\lipsum[13-14]
+
+\section{Related Work}
+\lipsum[15]
+And we need some citation here\cite{floyd1993random, stoica2001chord}.
+
+\lipsum[16]
+
+\section{Conclusion}
+\lipsum[17-18]
+%%% END BODY
+
+\label{body:end}
+\balance
+
+\bibliographystyle{ACM-Reference-Format}
+\bibliography{reference}
+
+\end{document}
